@@ -1,10 +1,10 @@
-# SimpleK8s Website
+# <img src="docs/images/icon.png" alt="SimpleK8s Website Logo" width="32" align="top"> SimpleK8s Website
 
-![SimpleK8s Website Logo](docs/images/icon.png)
+The official website for [SimpleK8s](https://simplek8s.org), the site where
+users read the documentation, browse the news, and download the software.
 
-The official website for [SimpleK8s](https://simplek8s.org), the site where users read the documentation, browse the news, and download the software.
-
-Built with [Hugo](https://gohugo.io/) and deployed as a static site served by Nginx from a container image.
+Built with [Hugo](https://gohugo.io/) and deployed as a static site served by
+Nginx from a container image.
 
 ## Structure
 
@@ -19,7 +19,8 @@ Built with [Hugo](https://gohugo.io/) and deployed as a static site served by Ng
 ## Prerequisites
 
 - [Hugo](https://gohugo.io/) (extended)
-- [Dart Sass](https://sass-lang.com/dart-sass/) (the `dart-sass` package; required by the `dartsass` transpiler)
+- [Dart Sass](https://sass-lang.com/dart-sass/) (the `dart-sass` package;
+  required by the `dartsass` transpiler)
 - Node.js and npm
 - Docker (for container builds)
 
