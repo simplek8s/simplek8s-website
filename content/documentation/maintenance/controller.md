@@ -33,7 +33,7 @@ Upgrade to a new version (keeps your configuration):
 
 ```console
 $ helm upgrade simplek8s-controller oci://ghcr.io/simplek8s/charts/simplek8s-controller \
-    --version 0.6.1 --namespace simplek8s --reuse-values
+    --version X.Y.Z --namespace simplek8s --reuse-values
 ```
 
 The code and the design document live at
